@@ -1,0 +1,29 @@
+
+.btn{
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  background:#00f7ff;
+  cursor:pointer;
+  font-weight:bold;
+  margin-top:20px;
+}
+form{
+  max-width:500px;
+  margin:auto;
+  display:grid;
+  gap:15px;
+}
+input,textarea{
+  padding:12px;
+  border-radius:8px;
+  border:none;
+}
+form{
+  max-width:500px;
+  margin:auto;
+  display:grid;
+  gap:15px;
+}
+
+
